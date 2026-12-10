@@ -1,8 +1,7 @@
 import java.util.Comparator;
 
 public class BuscadorProductos {
-
-  public int buscarPorCodigo(Producto[] catalogo, int codigoObjetivo) {
+    public int buscarPorCodigo(Producto[] catalogo, int codigoObjetivo) {
     if (catalogo == null || catalogo.length == 0) {
         return -1;
     }
@@ -25,7 +24,6 @@ public class BuscadorProductos {
 
     return -1;
 }
-
    public int buscarConComparador(Producto[] catalogo, Producto clave, Comparator<Producto> comparador) {
     if (catalogo == null || catalogo.length == 0 || clave == null || comparador == null) {
         return -1;
@@ -48,4 +46,5 @@ public class BuscadorProductos {
     }
 
     return -1;
+   }
 }
